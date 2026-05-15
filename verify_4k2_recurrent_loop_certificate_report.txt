@@ -1,0 +1,36 @@
+==============================================================================
+Verifier for the n = 2 mod 4 recurrent-loop certificate
+==============================================================================
+
+input_endpoint_graph_file=edge_state_graphs_6_to_1002.txt
+start_dimension=106
+entry_steps_checked=5
+loop_steps_checked=2
+finite_steps_checked_before_replay=7
+pairwise_Schur_nonsingularity_tests_before_replay=252
+
+Entry certificate audit
+------------------------------------------------------------------------------
+106 -> 110: patterns=(0, 11, 85, 51, 35, 33, 77, 96, 66); pair_tests=36
+110 -> 114: patterns=(0, 71, 11, 65, 86, 19, 37, 77, 63); pair_tests=36
+114 -> 118: patterns=(1, 20, 110, 13, 102, 86, 58, 83, 98); pair_tests=36
+118 -> 122: patterns=(1, 41, 23, 3, 58, 43, 103, 81, 78); pair_tests=36
+122 -> 126: patterns=(1, 98, 78, 3, 57, 96, 102, 81, 23); pair_tests=36
+
+Loop certificate audit
+------------------------------------------------------------------------------
+126 -> 130: patterns=(1, 41, 21, 3, 57, 43, 102, 81, 76); pair_tests=36
+130 -> 134: patterns=(1, 98, 78, 3, 57, 96, 102, 81, 23); pair_tests=36
+
+Exact loop identity
+------------------------------------------------------------------------------
+R_134_equals_R_126=True
+
+One additional loop replay sanity check
+------------------------------------------------------------------------------
+R_142_equals_R_134=True
+
+Verdict
+------------------------------------------------------------------------------
+finite_recurrent_loop_certificate_verified=True
+packed_loop_state_written_to=loop_state_R126_packed_edge_colours.txt
